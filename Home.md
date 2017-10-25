@@ -24,6 +24,7 @@ The project presentation is available here: [Untitled 1.pdf](https://github.com/
 - [ ] Bots play remaining instruments
 - [ ] Broadcast client keys
 - [ ] Create a new fanfare on the server, invite your buddies
+- [ ] Friendlier UI
 
 # Extra ideas
 
