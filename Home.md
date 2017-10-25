@@ -23,6 +23,7 @@ The project presentation is available here: [Untitled 1.pdf](https://github.com/
 - [ ] Split music sheets per instrument
 - [ ] Bots play remaining instruments
 - [ ] Broadcast client keys
+- [ ] Create a new fanfare on the server, invite your buddies
 
 # Extra ideas
 
