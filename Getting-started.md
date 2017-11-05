@@ -46,3 +46,5 @@ Either use your IDE or run:
 ninja -C build
 build/fanfaresimulator
 ```
+
+For now, this should do nothing (not even a _Hello World_). We'll get there. Here be dragons.
