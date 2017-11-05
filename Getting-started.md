@@ -4,6 +4,10 @@
 
 You can clone the repo using [GitHub Desktop](https://desktop.github.com/) or the CLI.
 
+```shell
+git clone git@github.com:fanfaresimulator/fanfaresimulator.git
+```
+
 ## Install dependencies
 
 * Windows users: get the latest `.msi` installer here: https://github.com/mesonbuild/meson/releases
