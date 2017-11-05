@@ -2,6 +2,14 @@
 
 Please open a GitHub issue if something goes wrong when setting up your machine.
 
+## Choose a text editor
+
+Use what you want. You can even choose `notepad.exe`, I don't care. Popular editors include:
+
+* Atom/Sublime Text, if you want to Keep It Simple, Stupid
+* Vim/~~Emacs~~, for power users
+* Microsoft Visual Studio©, if you want to be a Professional™ (read this before though: https://twitter.com/drunkvs)
+
 ## Clone the repo
 
 You can clone the repo using [GitHub Desktop](https://desktop.github.com/) or the CLI.
