@@ -20,7 +20,13 @@ git clone git@github.com:fanfaresimulator/fanfaresimulator.git
 
 ## Install dependencies
 
+### On Windows
+
 You first need to install CMake, the build system we'll use.
+
+### On Linux
+
+Install `cmake` and `ninja` from your package manager.
 
 ## Configure build
 
