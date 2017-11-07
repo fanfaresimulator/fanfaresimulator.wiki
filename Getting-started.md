@@ -20,20 +20,23 @@ git clone git@github.com:fanfaresimulator/fanfaresimulator.git
 
 ## Install dependencies
 
-You first need to install [Meson](http://mesonbuild.com), the build system we'll use.
-
-* Windows users: get the latest `.msi` installer here: https://github.com/mesonbuild/meson/releases
-* macOS users: get it with [Homebrew](https://brew.sh/): `brew install meson`
-* Linux users: get it from your package manager
+You first need to install CMake, the build system we'll use.
 
 ## Configure build
 
-If you are using an IDE, instructions may differ. For instance, to use the Professional Visual Studio© IDE: http://mesonbuild.com/Using-with-Visual-Studio.html
+### On Windows
 
-Otherwise, run this command from the repo's directory (on Windows with GitHub Desktop, you can use _Repository > Open in Command Prompt_):
+Open CMake GUI, choose the source folder, create a build folder inside the source folder, click _Configure_ and _Generate_. Import the `.sln` file in Visual Studio.
+
+### On Linux
+
+Otherwise, run this command from the repo's directory:
 
 ```shell
-meson build
+mkdir build
+cd build
+cmake .. --backend ninja
+cd ..
 ```
 
 This creates a new directory `build/`. You only need to run this once.
