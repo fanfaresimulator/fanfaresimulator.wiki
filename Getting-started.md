@@ -24,9 +24,14 @@ git clone git@github.com:fanfaresimulator/fanfaresimulator.git
 
 You first need to install CMake, the build system we'll use.
 
+Install the lastest stable version of `asio` from [[here|http://think-async.com/Asio/Download]]
+(We need feedback for windows)
+
 ### On Linux
 
 Install `cmake` and `make` from your package manager.
+
+Install `asio-devel` from your package manager.
 
 ## Configure build
 
