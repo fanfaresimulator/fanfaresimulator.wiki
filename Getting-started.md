@@ -26,7 +26,7 @@ You first need to install CMake, the build system we'll use.
 
 ### On Linux
 
-Install `cmake` and `ninja` from your package manager.
+Install `cmake` and `make` from your package manager.
 
 ## Configure build
 
@@ -41,8 +41,7 @@ Otherwise, run this command from the repo's directory:
 ```shell
 mkdir build
 cd build
-cmake .. --backend ninja
-cd ..
+cmake ..
 ```
 
 This creates a new directory `build/`. You only need to run this once.
@@ -52,8 +51,9 @@ This creates a new directory `build/`. You only need to run this once.
 Either use your IDE or run:
 
 ```shell
-ninja -C build
-build/fanfaresimulator
+cd build # If youŕe not there already
+make
+./fanfaresimulator
 ```
 
 For now, this should do nothing (not even a _Hello World_). We'll get there. Here be dragons.
