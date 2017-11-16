@@ -6,5 +6,7 @@ Asio       | Ok           | Linux/Mac/Win | [[link\|http://think-async.com/Asio/
 ACE        | +Complex     | ???           | [[link\|http://www.cs.wustl.edu/~schmidt/ACE.html]]
 C++ Network| Not seen     | ???           | [[link\|http://cpp-netlib.org/index.html]]
 
+Using Qt5 server
+
 ## Architecture
 ...
