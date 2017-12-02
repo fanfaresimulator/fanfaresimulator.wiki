@@ -5,7 +5,7 @@ La partition étant découpée en morceaux de durée aléatoire (entre un minimu
 Les notes problématiques dans la partition affichée sont repérées par A,B,C et D. La façon de construire une partition relative au morceau entre tStart et tEnd est la suivante (en pseudo-code) :
 
 
-_for (actual = notesOfPartition){_
+_for (actual in notesOfPartition){_
 
 _if (actual == ON){_
 
