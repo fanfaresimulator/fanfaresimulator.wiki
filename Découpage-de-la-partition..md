@@ -1,0 +1,42 @@
+La partition étant découpée en morceaux de durée aléatoire (entre un minimum de 0.5 secondes jusqu'à 3.0 secondes), le but est de transformer ces morceaux de partition en partitions jouables indépendamment l'une de l'autre, c'est-à-dire avoir un ON et un OFF pour toute note joué dans cet intervalle de temps.
+
+![Partition](http://imageshack.com/a/img922/106/mWv0ih.png)
+
+Les notes problématiques dans la partition affichée sont repérées par A,B,C et D. La façon de construire une partition relative au morceau entre tStart et tEnd est la suivante (en pseudo-code) :
+
+
+_for (actual = notesOfPartition){_
+
+_if (actual == ON){_
+
+_morceauPartition.add_last(actual)_
+
+_puitsDesOrphelins.add_last(actual)_
+
+_}_
+
+_else{_
+
+_if (ONCorrespondant(actual) in puitsDesOrphelins){_
+
+_morceauPartition.add_last(actual)_
+
+_}_
+
+_else{    // c'est le cas de A _
+
+_morceauPartition.add_first(ONCorrespondant(actual))_
+
+_morceauPartition.add_last(actual)_
+
+_}_
+
+_}_
+
+_for (orphelin in puitsDesOrphelins) {   // Les orphelins seront B,C et D _
+
+_morceauPartition.add_last(OFFCorrespondant(orphelin))_
+
+_}_
+
+_}_
