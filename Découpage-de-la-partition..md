@@ -1,4 +1,4 @@
-La partition étant découpée en morceaux de durée aléatoire (entre un minimum de 0.5 secondes jusqu'à 3.0 secondes), le but est de transformer ces morceaux de partition en partitions jouables indépendamment l'une de l'autre, c'est-à-dire avoir un ON et un OFF pour toute note joué dans cet intervalle de temps.
+La partition étant découpée en morceaux de durée aléatoire (entre un minimum de 0.5 secondes jusqu'à 3.0 secondes), le but est de transformer ces morceaux de partition en partitions jouables indépendamment l'une de l'autre, c'est-à-dire avoir un ON et un OFF pour toute note jouée dans cet intervalle de temps.
 
 ![Partition](http://imageshack.com/a/img922/106/mWv0ih.png)
 
