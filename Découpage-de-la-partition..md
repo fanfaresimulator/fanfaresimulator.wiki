@@ -23,7 +23,7 @@ _morceauPartition.add_last(actual)_
 
 _}_
 
-_else{    // c'est le cas de A _
+_else{    // c'est le cas de A_
 
 _morceauPartition.add_first(ONCorrespondant(actual))_
 
@@ -33,7 +33,7 @@ _}_
 
 _}_
 
-_for (orphelin in puitsDesOrphelins) {   // Les orphelins seront B,C et D _
+_for (orphelin in puitsDesOrphelins) {   // Les orphelins seront B,C et D_
 
 _morceauPartition.add_last(OFFCorrespondant(orphelin))_
 
