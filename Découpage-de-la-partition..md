@@ -43,4 +43,4 @@ _}_
 
 
 L'idée à la base du système est la suivante : à chaque fois que l'on analyse une note, si elle est ON, on ne cherche pas son prédécesseur, mais on l'ajoute à la liste de prédécesseurs potentiels (puitsDesOrphelins). Si elle est OFF, on cherche son prédécesseur ON. S'il existe, c'est ok, sinon, on le crée au temps tStart.
-A la fin de ce processus, les prédécesseur potentiels de puitsDesOrphelins qui restent sont forcément des ON sans OFF dans le morceaux, donc on ajoute les OFF correspondants au temps tEnd.
+A la fin de ce processus, les prédécesseur potentiels de puitsDesOrphelins qui restent sont forcément des ON sans OFF dans le morceau, donc on ajoute les OFF correspondants au temps tEnd.
