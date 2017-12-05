@@ -1,4 +1,4 @@
-The project presentation is available here: [Untitled 1.pdf](https://github.com/fanfaresimulator/fanfaresimulator/files/1415913/Untitled.1.pdf)
+The project presentation is available here: [Untitled 1.pdf](https://github.com/fanfaresimulator/fanfaresimulator/files/1415913/Untitled.1.pdf) (source: http://fs.emersion.fr/protected/docs/Untitled%201.odp)
 
 # Roadmap
 
