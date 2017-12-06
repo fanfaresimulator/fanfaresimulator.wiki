@@ -5,7 +5,7 @@ Boost.Asio | Seems Good   | Linux/Mac/Win | [[link\|http://www.boost.org/doc/lib
 Asio       | Ok           | Linux/Mac/Win | [[link\|http://think-async.com/Asio/]]
 ACE        | +Complex     | ???           | [[link\|http://www.cs.wustl.edu/~schmidt/ACE.html]]
 C++ Network| Not seen     | ???           | [[link\|http://cpp-netlib.org/index.html]]
-QtNetwork  | The one we use| Linix/mac/Win | [[link\|http://doc.qt.io/qt-5/qtnetwork-index.html]] 
+QtNetwork  | The one we use| Linux/mac/Win | [[link\|http://doc.qt.io/qt-5/qtnetwork-index.html]] 
 
 Using Qt5 server
 
