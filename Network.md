@@ -80,7 +80,8 @@ Json Note
   "key":<int> [0-127],
   "velocity":<int> [0-127],
   "track":<int>
-}```
+}
+```
 
 JsonPupitre
 ```js
@@ -88,19 +89,22 @@ JsonPupitre
   "track" : <int>,
   "instrument" : {Intrument},
   "taken" : <bool> // (optional : if not present no error and = false when parsed)
-}```
+}
+```
 
 JsonInstrument
 ```js
 {
   "id" : <int>
-}```
+}
+```
 
 JsonPartition
 ```js
 {
   "notes" : [Note],
   "pupitres" : [Pupitre] // maybe useless
-}```
+}
+```
 
 
