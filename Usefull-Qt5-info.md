@@ -2,7 +2,9 @@
 how to use signals and slots [here](http://doc.qt.io/qt-5/signalsandslots.html)
 ```c++
 QByteArray array;
-array.toStdString(); // from Qt5.9 therefore it won't compile on most windows systems.
-//Use Instead which needs Qt5.4 to work
+
+// Don't do that (won't work on Qt < 5.9):
+array.toStdString();
+// Use this instead (which works on older versions, Qt >= 5.4)
 QString(array).toStdString();
 ```
