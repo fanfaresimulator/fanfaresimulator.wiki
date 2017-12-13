@@ -4,24 +4,24 @@ The project presentation is available here: [Untitled 1.pdf](https://github.com/
 
 ## Minimum Viable Product
 
-- [ ] Basic UI (suggested: OpenGL)
-  - [ ] Init renderer, swap buffers
-  - [ ] Display falling notes
-- [ ] Basic network (send notes from client to server)
-- [ ] Client engine
-  - [ ] Game loop, call UI renderer
-  - [ ] Read keyboard events, send to network stack
-  - [ ] Load music sheet, send notes to UI
-- [ ] Server engine
-  - [ ] Game loop
-  - [ ] Receive keys from client, send to synthesizer
-- [ ] Synthesizer (suggested: MIDI)
-- [ ] Music sheet parser (suggested: MIDI)
+- [X] Basic UI (suggested: OpenGL)
+  - [X] Init renderer, swap buffers
+  - [X] Display falling notes
+- [X] Basic network (send notes from client to server)
+- [X] Client engine
+  - [X] Game loop, call UI renderer
+  - [X] Read keyboard events, send to network stack
+  - [X] Load music sheet, send notes to UI
+- [X] Server engine
+  - [X] Game loop
+  - [X] Receive keys from client, send to synthesizer
+- [X] Synthesizer (suggested: MIDI)
+- [X] Music sheet parser (suggested: MIDI)
 
 ## Planned features
 
-- [ ] Split music sheets per instrument
-- [ ] Bots play remaining instruments
+- [X] Split music sheets per instrument
+- [X] Bots play remaining instruments
 - [ ] Broadcast client keys
 - [ ] Create a new fanfare on the server, invite your buddies
 - [ ] Friendlier UI
