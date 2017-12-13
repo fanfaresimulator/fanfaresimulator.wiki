@@ -28,7 +28,8 @@ typedef enum {                  // sent by, why
   SIG_START,                    // server, start the game
   SIG_LOBBIES,                  // server, advertise all lobbies (NOT YET IMPLEMENTED)
   SIG_PUPITRES,                 // server, advertise all pupitres
-  SIG_PARTITION                 // server, send partition
+  SIG_PARTITION,                // server, send partition
+  SIG_PING                      // both, ping / pong
 } Protocol_sig;
 ```
 
