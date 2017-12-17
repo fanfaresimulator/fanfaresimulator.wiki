@@ -29,8 +29,8 @@ The project presentation is available here: [Untitled 1.pdf](https://github.com/
 # Extra ideas
 
 - [ ] Select keyboard layout
-- [ ] Let the client decide with how many keys he want to play (playing with a lot of keys is more difficult)
-- [ ] Real time synchronization between clients
+- [x] Let the client decide with how many keys he want to play (playing with a lot of keys is more difficult)
+- [x] Real time synchronization between clients
 - [ ] Noob mode: notes falling
 - [ ] Mouse mode: click circles
 - [ ] Clients make noise (playing from different locations)
